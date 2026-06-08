@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}DAM: Artworks{% endblock %}
+
+{% block content %}
+
+{% for artwork in artworks %}
+<div>
+  <img src="{{ artwork.image }}" alt="artwork image">
+  <h2>{{ artwork.title }}</h2>
+  <h3>{{ artwork.artist }}</h3>
+  <h3>{{ artwork.creation_date }}</h3>
+  <div>{{ artwork.desc|safe  }}</div>
+</div>
+{% endfor %}
+
+{% endblock %}
