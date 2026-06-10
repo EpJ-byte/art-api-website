@@ -3,4 +3,10 @@
 {% block title %}DAM: Home{% endblock %}
 
 {% block content %}
+<div>
+    <h1 class="page-title"><i>The Digital Art Museum</i></h1>
+    <h2 class="page-subtitle">The greats of the art world, placed inside your web-browser.</h2>
+
+    <div class="button-link"><a href="{{ url_for('artworks_page', page=1) }}"><h3 id="view-pieces-button" class="button-link-text bgc-red">View Some Pieces</h3></a></div>
+</div>
 {% endblock %}

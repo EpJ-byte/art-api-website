@@ -1,0 +1,68 @@
+/*
+gray: rgb(225, 225, 225)
+dark gray: rgb(33, 33, 33)
+brown: rgb(48, 32, 16)
+red: rgb(158, 11, 11)
+
+The "Bethany" font is made by Attract Studio. Link: https://www.creativefabrica.com/designer/attract-studio/ref/233368/
+*/
+
+@font-face {
+    font-family: 'Bethany';
+    src: url("Bethany.otf") format("opentype");
+}
+
+body {
+    background-color: rgb(225, 225, 225);
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.bgc-brown {
+    background-color: rgb(48, 32, 16) !important;
+}
+.bgc-red {
+    background-color: rgb(158, 11, 11);
+}
+
+.page-title {
+    padding: 20px;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 50px !important;
+    font-weight: bold;
+    color: rgb(33, 33, 33);
+}
+.page-subtitle {
+    padding-bottom: 30px;
+    padding-left: 20px;
+    font-family: Bethany, serif;
+    color: rgb(33, 33, 33);
+}
+.standard-text {
+    color: rgb(225, 225, 225) !important;
+    font-family: Bethany, serif;
+}
+
+.button-link {
+    display: flex;
+    justify-content: center;
+}
+.button-link-text {
+    color: rgb(225, 225, 225);
+    font-family: Bethany, serif;
+    padding: 20px;
+}
+#view-pieces-button {
+    text-align: center;
+    display: inline-block;
+    margin-bottom: 0 !important;
+}
+
+#spacer {
+    flex-grow: 1;
+}
+footer {
+    background-color: rgb(48, 32, 16) !important;
+}
