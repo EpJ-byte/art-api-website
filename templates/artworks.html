@@ -4,25 +4,40 @@
 
 {% block content %}
 <div>
-  <div>
+  <div id="page-navigator">
     {% if page <= 1 %}
-      <p>{{ page }} <a href="{{ url_for('artworks_page', page=page+1) }}"> >> </a></p>
+      <p><a class="page-navigator-link"><< </a> {{ page }} <a class="page-navigator-link" href="{{ url_for('artworks_page', page=page+1) }}"> >></a></p>
     {% elif page >= 11011 %}
-      <p><a href="{{ url_for('artworks_page', page=page-1) }}"> << </a> {{ page }}</p>
+      <p><a class="page-navigator-link" href="{{ url_for('artworks_page', page=page-1) }}"><< </a> {{ page }} <a class="page-navigator-link"> >></a></p>
     {% else %}
-      <p><a href="{{ url_for('artworks_page', page=page-1) }}"> << </a> {{ page }} <a href="{{ url_for('artworks_page', page=page+1) }}"> >> </a></p>
+      <p><a class="page-navigator-link" href="{{ url_for('artworks_page', page=page-1) }}"><< </a> {{ page }} <a class="page-navigator-link" href="{{ url_for('artworks_page', page=page+1) }}"> >></a></p>
     {% endif %}
   </div>
 
-  {% for artwork in artworks %}
   <div>
-    <img src="{{ artwork.image }}" alt="artwork image">
-    <h2>{{ artwork.title }}</h2>
-    <h3>{{ artwork.artist }}</h3>
-    <h3>{{ artwork.creation_date }}</h3>
-    <div>{{ artwork.desc|safe  }}</div>
+    {% for artwork in artworks %}
+    <div class="artwork-container">
+      <img src="{{ artwork.image }}" alt="artwork image" class="artwork-image">
+      <h2 class="artwork-title">{{ artwork.title }}</h2>
+
+      {% if artwork.desc %}
+        <h3 class="artwork-details">Made by {{ artwork.artist }}</h3>
+      {% else %}
+        <h3 class="artwork-details">Artist Unknown</h3>
+      {% endif %}
+
+      <h3 class="artwork-details">Year or Estimated Years of Creation: {{ artwork.creation_date }}</h3>
+
+      {% if artwork.desc %}
+        <div class="artwork-desc">  {{ artwork.desc|safe  }}</div>
+      {% else %}
+        <div class="artwork-desc">  No description is available for this piece.</div>
+      {% endif %}
+      <br>
+      <div class="red-line">#</div>
+    </div>
+    {% endfor %}
   </div>
-  {% endfor %}
 
 </div>
 {% endblock %}

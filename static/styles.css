@@ -5,6 +5,7 @@ brown: rgb(48, 32, 16)
 red: rgb(158, 11, 11)
 
 The "Bethany" font is made by Attract Studio. Link: https://www.creativefabrica.com/designer/attract-studio/ref/233368/
+base font size: 18px
 */
 
 @font-face {
@@ -45,6 +46,38 @@ body {
     font-family: Bethany, serif;
 }
 
+.artwork-container {
+    padding: 20px !important;
+    margin-left: 20px !important;
+    margin-right: 20px !important;
+}
+.artwork-image {
+    height: 500px;
+    background-color: rgb(48, 32, 16);
+    padding: 20px !important;
+}
+.artwork-desc {
+    color: rgb(33, 33, 33);
+    font-family: Bethany, serif;
+    font-size: 18px !important;
+    text-indent: 15px;
+}
+.artwork-title {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 40px !important;
+    font-weight: bold;
+    color: rgb(33, 33, 33);
+}
+.artwork-details {
+    font-family: Bethany, serif;
+    font-size: 18px !important;
+    color: rgb(33, 33, 33);
+}
+.red-line {
+    color: rgb(158, 11, 11);
+    background-color: rgb(158, 11, 11);
+}
+
 .button-link {
     display: flex;
     justify-content: center;
@@ -65,4 +98,18 @@ body {
 }
 footer {
     background-color: rgb(48, 32, 16) !important;
+}
+
+#page-navigator {
+    justify-content: center;
+    text-align: center;
+    font-family: Bethany, serif;
+    font-size: 18px !important;
+    color: rgb(158, 11, 11) !important;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.page-navigator-link {
+    color: rgb(158, 11, 11) !important;
+    text-decoration: none !important;
 }
